@@ -4,7 +4,7 @@ import InteriorTemplate from "@/components/pages/interior";
 
 export const metadata: Metadata = generatePageMetadata({
   title: "Interior Painting Services Tampa Bay | Professional House Painters",
-  description: "Expert interior painting services in Tampa, St. Petersburg, Clearwater. Transform your home with premium paints and professional finishes. Free estimates. Call (727) 614-5087!",
+  description: "Expert interior painting services in Tampa, St. Petersburg, Clearwater. Transform your home with premium paints and professional finishes. Free estimates. Call (727) 256-4467!",
   path: "/interior-painting",
   keywords: [
     "interior painting Tampa",
