@@ -4,7 +4,7 @@ import ContactTemplate from "@/components/pages/contact";
 
 export const metadata: Metadata = generatePageMetadata({
   title: "Contact Us - Free Painting Estimates | DHS Painting Tampa Bay",
-  description: "Contact Tampa Bay's trusted painting professionals for your free estimate. Licensed, insured, and serving Tampa, St. Petersburg, Clearwater & Pinellas Park. Call (727) 614-5087!",
+  description: "Contact Tampa Bay's trusted painting professionals for your free estimate. Licensed, insured, and serving Tampa, St. Petersburg, Clearwater & Pinellas Park. Call (727) 256-4467!",
   path: "/contact",
   keywords: [
     "contact painter tampa",
